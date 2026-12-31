@@ -1,0 +1,2 @@
+- Use for stories that open with heavy suspense/tension and resolve into relief.
+- Recommended start offset (`start_s`): `20.0s`.

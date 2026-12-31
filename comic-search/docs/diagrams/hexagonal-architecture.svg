@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 520" width="1160" height="520" role="img" aria-label="comic-search hexagonal architecture">
+  <defs>
+    <linearGradient id="hbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <marker id="harr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="harr-p" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#a78bfa"/>
+    </marker>
+    <marker id="harr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34d399"/>
+    </marker>
+    <style>
+      text { font-family: "Inter", "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .h { fill: #f8fafc; font-size: 20px; font-weight: 700; }
+      .sub { fill: #94a3b8; font-size: 13px; }
+      .lbl { font-size: 11px; font-weight: 700; letter-spacing: 0.08em; }
+      .ct { fill: #f1f5f9; font-size: 13.5px; font-weight: 700; }
+      .cd { fill: #cbd5e1; font-size: 11.5px; }
+    </style>
+  </defs>
+
+  <rect width="1160" height="520" rx="20" fill="url(#hbg)" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="36" y="42" class="h">comic-search: Hexagonal Architecture (Ports &amp; Adapters)</text>
+  <text x="36" y="64" class="sub">Clean separation between Interfaces, Application Services, Pure Domain, and Infrastructure Adapters</text>
+
+  <!-- Layer 1: Interfaces -->
+  <rect x="32" y="88" width="1096" height="86" rx="14" fill="#111f33" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="52" y="110" class="lbl" fill="#38bdf8">INTERFACES</text>
+
+  <rect x="52" y="120" width="510" height="42" rx="10" fill="#0b1220" stroke="#38bdf8" stroke-width="1.1"/>
+  <text x="307" y="140" text-anchor="middle" class="ct">CLI (cli.py / python -m comic_search)</text>
+  <text x="307" y="155" text-anchor="middle" class="cd">search • download • cache</text>
+
+  <rect x="598" y="120" width="510" height="42" rx="10" fill="#0b1220" stroke="#38bdf8" stroke-width="1.1"/>
+  <text x="853" y="140" text-anchor="middle" class="ct">Python SDK (comic_search.__init__)</text>
+  <text x="853" y="155" text-anchor="middle" class="cd">Direct import used by comic_ingest.py</text>
+
+  <!-- Layer 2: Application -->
+  <rect x="32" y="196" width="1096" height="86" rx="14" fill="#1c1830" stroke="#a78bfa" stroke-width="1.2"/>
+  <text x="52" y="218" class="lbl" fill="#c4b5fd">APPLICATION</text>
+
+  <rect x="52" y="228" width="510" height="42" rx="10" fill="#0f0d1c" stroke="#a78bfa" stroke-width="1.1"/>
+  <text x="307" y="248" text-anchor="middle" class="ct">SearchService</text>
+  <text x="307" y="263" text-anchor="middle" class="cd">SQLite cache • Alias expansion • Unified ranking (0.25 to 1.0)</text>
+
+  <rect x="598" y="228" width="510" height="42" rx="10" fill="#0f0d1c" stroke="#a78bfa" stroke-width="1.1"/>
+  <text x="853" y="248" text-anchor="middle" class="ct">DownloadService</text>
+  <text x="853" y="263" text-anchor="middle" class="cd">URL routing • MD5 validation • JSON v2 receipt</text>
+
+  <!-- Layer 3: Domain -->
+  <rect x="32" y="304" width="1096" height="86" rx="14" fill="#102623" stroke="#34d399" stroke-width="1.2"/>
+  <text x="52" y="326" class="lbl" fill="#6ee7b7">DOMAIN (PURE, ZERO I/O)</text>
+
+  <rect x="52" y="336" width="246" height="42" rx="10" fill="#0a1715" stroke="#34d399" stroke-width="1"/>
+  <text x="175" y="356" text-anchor="middle" class="ct">Models</text>
+  <text x="175" y="371" text-anchor="middle" class="cd">Comic • SearchOutcome</text>
+
+  <rect x="318" y="336" width="246" height="42" rx="10" fill="#0a1715" stroke="#34d399" stroke-width="1"/>
+  <text x="441" y="356" text-anchor="middle" class="ct">Ports</text>
+  <text x="441" y="371" text-anchor="middle" class="cd">ComicSourcePort • CachePort</text>
+
+  <rect x="584" y="336" width="268" height="42" rx="10" fill="#0a1715" stroke="#34d399" stroke-width="1"/>
+  <text x="718" y="356" text-anchor="middle" class="ct">textutils + aliases</text>
+  <text x="718" y="371" text-anchor="middle" class="cd">EN↔PT alias expansion &amp; rank</text>
+
+  <rect x="872" y="336" width="236" height="42" rx="10" fill="#0a1715" stroke="#34d399" stroke-width="1"/>
+  <text x="990" y="356" text-anchor="middle" class="ct">Errors</text>
+  <text x="990" y="371" text-anchor="middle" class="cd">ComicSearchError codes</text>
+
+  <!-- Layer 4: Infrastructure -->
+  <rect x="32" y="412" width="1096" height="86" rx="14" fill="#211b13" stroke="#fbbf24" stroke-width="1.2"/>
+  <text x="52" y="434" class="lbl" fill="#fde68a">INFRASTRUCTURE (ADAPTERS)</text>
+
+  <rect x="52" y="444" width="246" height="42" rx="10" fill="#12100d" stroke="#fbbf24" stroke-width="1"/>
+  <text x="175" y="464" text-anchor="middle" class="ct">AsyncHttpClient</text>
+  <text x="175" y="479" text-anchor="middle" class="cd">HTTP/2 • Retry • Range 206</text>
+
+  <rect x="318" y="444" width="246" height="42" rx="10" fill="#12100d" stroke="#fbbf24" stroke-width="1"/>
+  <text x="441" y="464" text-anchor="middle" class="ct">SQLiteCache</text>
+  <text x="441" y="479" text-anchor="middle" class="cd">WAL • FTS5 • 15m TTL</text>
+
+  <rect x="584" y="444" width="236" height="42" rx="10" fill="#12100d" stroke="#fbbf24" stroke-width="1"/>
+  <text x="702" y="464" text-anchor="middle" class="ct">archives.py</text>
+  <text x="702" y="479" text-anchor="middle" class="cd">Anti-ZipSlip • 7z • img2pdf</text>
+
+  <rect x="840" y="444" width="268" height="42" rx="10" fill="#111d2e" stroke="#38bdf8" stroke-width="1.3"/>
+  <text x="974" y="464" text-anchor="middle" class="ct">ArchiveSource (archive.org)</text>
+  <text x="974" y="479" text-anchor="middle" class="cd">Advanced Search • Metadata • MD5</text>
+
+  <!-- Vertical Connectors -->
+  <path d="M 307 162 L 307 224" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#harr-b)"/>
+  <path d="M 853 162 L 853 224" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#harr-b)"/>
+  <path d="M 307 270 L 307 302" fill="none" stroke="#a78bfa" stroke-width="2" marker-end="url(#harr-p)"/>
+  <path d="M 853 270 L 853 302" fill="none" stroke="#a78bfa" stroke-width="2" marker-end="url(#harr-p)"/>
+  <path d="M 441 412 L 441 382" fill="none" stroke="#34d399" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#harr-g)"/>
+  <path d="M 718 412 L 718 382" fill="none" stroke="#34d399" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#harr-g)"/>
+</svg>

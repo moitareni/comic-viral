@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "music": [
+    {
+      "id": "noir_rain_drone",
+      "mood": "noir",
+      "file": "music/noir/noir_rain_drone.wav",
+      "bpm": 64,
+      "duration_s": 90.0,
+      "tags": [
+        "noir",
+        "dark",
+        "rain",
+        "drone",
+        "d-minor"
+      ],
+      "license": "generated-local"
+    }
+  ],
+  "sfx": [
+    {
+      "id": "sub_boom_noir",
+      "category": "boom",
+      "file": "sfx/boom/sub_boom_noir.wav",
+      "duration_s": 1.6,
+      "tags": [
+        "sub",
+        "reveal",
+        "impact"
+      ],
+      "license": "generated-local"
+    },
+    {
+      "id": "soft_whoosh_noir",
+      "category": "whoosh",
+      "file": "sfx/whoosh/soft_whoosh_noir.wav",
+      "duration_s": 0.45,
+      "tags": [
+        "whip-pan",
+        "transition",
+        "soft"
+      ],
+      "license": "generated-local"
+    }
+  ]
+}

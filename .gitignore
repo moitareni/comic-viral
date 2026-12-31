@@ -1,0 +1,27 @@
+# Secrets & local environment
+.env
+**/.env
+!.env.example
+!**/.env.example
+
+# Heavy JS dependencies
+**/node_modules/
+
+# Python caches & build artifacts
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Generated workspace artifacts & media
+projects/
+generated_videos/*
+!generated_videos/README.md
+comic-search/downloads/*
+!comic-search/downloads/.gitkeep
+comic-search/.cache/
+_qa_frames/
+
+# OS junk
+.DS_Store
+Thumbs.db

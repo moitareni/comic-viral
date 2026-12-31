@@ -1,0 +1,27 @@
+{
+  "name": "comic-viral-engine",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Remotion 9:16 rendering engine for comic-viral (blur-card, fullbleed-noir, kinetic-action)",
+  "scripts": {
+    "build": "tsc --noEmit",
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts ComicShort"
+  },
+  "dependencies": {
+    "@remotion/captions": "4.0.552",
+    "@remotion/cli": "4.0.552",
+    "@remotion/motion-blur": "4.0.552",
+    "@remotion/transitions": "4.0.552",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "4.0.552",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.6.3"
+  }
+}

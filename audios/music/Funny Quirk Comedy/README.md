@@ -1,0 +1,1 @@
+- Use for lighthearted, playful, and comedic comic stories.

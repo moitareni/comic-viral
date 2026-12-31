@@ -1,0 +1,1 @@
+- Use for investigative tension and detective-style comic arcs.

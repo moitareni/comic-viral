@@ -1,0 +1,2 @@
+- Use for curious, ironic, or playfully chaotic comic stories.
+- License: CC-BY-4.0 (Kevin MacLeod, incompetech.com).

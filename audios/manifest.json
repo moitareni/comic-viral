@@ -1,0 +1,437 @@
+{
+  "version": 2,
+  "music": [
+    {
+      "id": "funny_quirk_comedy",
+      "name": "Funny Quirk Comedy",
+      "mood": "groovy",
+      "file": "music/Funny Quirk Comedy/Funny Quirky Comedy (Free Download Background Music).mp3",
+      "start_s": 0.0,
+      "description": "Lighthearted, playful, and comedic stories.",
+      "bpm": null,
+      "duration_s": null,
+      "tags": [
+        "comedy",
+        "light"
+      ],
+      "license": "royalty-free",
+      "hpf_lufs": -15.09,
+      "lra": 5.1,
+      "mid_rms_db": -19.47,
+      "perceptual_gain_db": -1.5,
+      "dark_tilt_db": -0.0,
+      "file_mtime": 1798635386.7
+    },
+    {
+      "id": "instrumental_happy",
+      "name": "Instrumental Happy",
+      "mood": "groovy",
+      "file": "music/Instrumental Happy/Instrumental Happy Uplifting Free No Copyright Vlog Joy _ Chill Background Music.mp3",
+      "start_s": 0.0,
+      "description": "Happy, upbeat, and fun stories.",
+      "bpm": null,
+      "duration_s": null,
+      "tags": [
+        "happy",
+        "uplifting"
+      ],
+      "license": "royalty-free",
+      "hpf_lufs": -12.27,
+      "lra": 3.6,
+      "mid_rms_db": -17.0,
+      "perceptual_gain_db": -3.98,
+      "dark_tilt_db": -0.0,
+      "file_mtime": 1798634435.7
+    },
+    {
+      "id": "jazz_noir",
+      "name": "Jazz Noir",
+      "mood": "noir",
+      "file": "music/Jazz Noir/Jazz Noir Detective Music.mp3",
+      "start_s": 0.0,
+      "description": "Investigative tension and detective-style stories.",
+      "bpm": null,
+      "duration_s": null,
+      "tags": [
+        "noir",
+        "detective"
+      ],
+      "license": "royalty-free",
+      "hpf_lufs": -17.63,
+      "lra": 6.9,
+      "mid_rms_db": -22.25,
+      "perceptual_gain_db": 1.27,
+      "dark_tilt_db": -0.0,
+      "file_mtime": 1798634196.1
+    },
+    {
+      "id": "neutral",
+      "name": "Neutral",
+      "mood": "neutral",
+      "file": "music/Neutral/aesthetic music.mp3",
+      "start_s": 0.0,
+      "description": "Neutral fallback when no specific mood dominates.",
+      "bpm": null,
+      "duration_s": null,
+      "tags": [
+        "neutral",
+        "ambient"
+      ],
+      "license": "royalty-free",
+      "hpf_lufs": -13.76,
+      "lra": 1.3,
+      "mid_rms_db": -21.81,
+      "perceptual_gain_db": 0.66,
+      "dark_tilt_db": -1.69,
+      "file_mtime": 1798635734.0
+    },
+    {
+      "id": "sneaky_snitch",
+      "name": "Sneaky Snitch (Kevin MacLeod)",
+      "mood": "groovy",
+      "file": "music/Sneaky Snitch (Kevin MacLeod)/Sneaky Snitch (Kevin MacLeod) - Background Music (HD).mp3",
+      "start_s": 0.0,
+      "description": "Curious, ironic, or playfully chaotic stories.",
+      "bpm": null,
+      "duration_s": null,
+      "tags": [
+        "mischievous",
+        "curious"
+      ],
+      "license": "CC-BY-4.0 (Kevin MacLeod)",
+      "hpf_lufs": -22.14,
+      "lra": 3.2,
+      "mid_rms_db": -30.08,
+      "perceptual_gain_db": 8.93,
+      "dark_tilt_db": -1.57,
+      "file_mtime": 1798634627.7
+    },
+    {
+      "id": "heartbreaking",
+      "name": "Heartbreaking (Kevin MacLeod)",
+      "mood": "melancholic",
+      "file": "music/Heartbreaking/Heartbreaking (Kevin MacLeod).mp3",
+      "start_s": 0.0,
+      "description": "Sad, melancholic, painful, reflective, or heavy-ending stories.",
+      "bpm": null,
+      "duration_s": null,
+      "tags": [
+        "sad",
+        "piano",
+        "melancholic"
+      ],
+      "license": "CC-BY-4.0 (Kevin MacLeod)",
+      "hpf_lufs": -29.79,
+      "lra": 8.0,
+      "mid_rms_db": -35.41,
+      "perceptual_gain_db": 12.0,
+      "dark_tilt_db": -0.0,
+      "file_mtime": 1798681677.5
+    },
+    {
+      "id": "chase",
+      "name": "Chase (Kevin MacLeod)",
+      "mood": "tension",
+      "file": "music/Chase/Chase (Kevin MacLeod).mp3",
+      "start_s": 0.0,
+      "description": "Intense action, high-stakes tension, and chase sequences.",
+      "bpm": null,
+      "duration_s": null,
+      "tags": [
+        "action",
+        "chase",
+        "tension"
+      ],
+      "license": "CC-BY-4.0 (Kevin MacLeod)",
+      "hpf_lufs": -20.67,
+      "lra": 16.9,
+      "mid_rms_db": -29.61,
+      "perceptual_gain_db": 8.41,
+      "dark_tilt_db": -2.55,
+      "file_mtime": 1798681692.5
+    },
+    {
+      "id": "thriller_violin",
+      "name": "Thriller Violin",
+      "mood": "tension",
+      "file": "music/Thriller Violin/Tense Suspenseful Low Strings, Heartbeat Percussion _ Synth Drones for Thriller Scenes (70 BPM).mp3",
+      "start_s": 20.0,
+      "description": "Stories opening with heavy suspense and resolving into relief. Starts at 20s.",
+      "bpm": null,
+      "duration_s": null,
+      "tags": [
+        "suspense",
+        "strings"
+      ],
+      "license": "royalty-free",
+      "hpf_lufs": -17.46,
+      "lra": 4.5,
+      "mid_rms_db": -23.68,
+      "perceptual_gain_db": 2.62,
+      "dark_tilt_db": -0.02,
+      "file_mtime": 1798633012.8
+    }
+  ],
+  "sfx": [
+    {
+      "id": "air_whoosh",
+      "category": "whoosh",
+      "file": "sfx/whoosh/air_whoosh.mp3",
+      "description": "Soft transitions (blur-slide, subtle pan).",
+      "source_url": "https://assets.mixkit.co/active_storage/sfx/1492/1492-preview.mp3",
+      "duration_s": null,
+      "tags": [],
+      "license": "mixkit-free"
+    },
+    {
+      "id": "cinematic_whoosh_fast",
+      "category": "whoosh",
+      "file": "sfx/whoosh/cinematic_whoosh_fast.mp3",
+      "description": "Whip-pans and rapid scene cuts.",
+      "source_url": "https://assets.mixkit.co/active_storage/sfx/1491/1491-preview.mp3",
+      "duration_s": null,
+      "tags": [],
+      "license": "mixkit-free"
+    },
+    {
+      "id": "fast_sweep",
+      "category": "whoosh",
+      "file": "sfx/whoosh/fast_sweep.mp3",
+      "description": "Quick zoom-in/out on faces or panels.",
+      "source_url": "https://assets.mixkit.co/active_storage/sfx/1486/1486-preview.mp3",
+      "duration_s": null,
+      "tags": [],
+      "license": "mixkit-free"
+    },
+    {
+      "id": "windy_swoosh",
+      "category": "whoosh",
+      "file": "sfx/whoosh/windy_swoosh.mp3",
+      "description": "Spin-blur and time or location shifts.",
+      "source_url": "https://assets.mixkit.co/active_storage/sfx/1461/1461-preview.mp3",
+      "duration_s": null,
+      "tags": [],
+      "license": "mixkit-free"
+    },
+    {
+      "id": "cinematic_deep_impact",
+      "category": "boom",
+      "file": "sfx/boom/cinematic_deep_impact.mp3",
+      "description": "Opening hook, reveals, and dramatic turns.",
+      "source_url": "https://assets.mixkit.co/active_storage/sfx/788/788-preview.mp3",
+      "duration_s": null,
+      "tags": [],
+      "license": "mixkit-free"
+    },
+    {
+      "id": "big_cinematic_impact",
+      "category": "boom",
+      "file": "sfx/boom/big_cinematic_impact.mp3",
+      "description": "Emotional climax or narrative shock.",
+      "source_url": "https://assets.mixkit.co/active_storage/sfx/2908/2908-preview.mp3",
+      "duration_s": null,
+      "tags": [],
+      "license": "mixkit-free"
+    },
+    {
+      "id": "trailer_epic_impact",
+      "category": "boom",
+      "file": "sfx/boom/trailer_epic_impact.mp3",
+      "description": "Villain entrance or decisive blow.",
+      "source_url": "https://assets.mixkit.co/active_storage/sfx/2182/2182-preview.mp3",
+      "duration_s": null,
+      "tags": [],
+      "license": "mixkit-free"
+    },
+    {
+      "id": "cinematic_trailer_riser",
+      "category": "riser",
+      "file": "sfx/riser/cinematic_trailer_riser.mp3",
+      "description": "Building tension before a climax or reveal.",
+      "source_url": "https://assets.mixkit.co/active_storage/sfx/1144/1144-preview.mp3",
+      "duration_s": null,
+      "tags": [],
+      "license": "mixkit-free"
+    },
+    {
+      "id": "cinematic_drama_riser",
+      "category": "riser",
+      "file": "sfx/riser/cinematic_drama_riser.mp3",
+      "description": "Dramatic swell before an emotional turn.",
+      "source_url": "https://assets.mixkit.co/active_storage/sfx/2719/2719-preview.mp3",
+      "duration_s": null,
+      "tags": [],
+      "license": "mixkit-free"
+    },
+    {
+      "id": "glass_hit_suspense",
+      "category": "riser",
+      "file": "sfx/riser/glass_hit_suspense.mp3",
+      "description": "Suspense pause or quiet shock.",
+      "source_url": "https://assets.mixkit.co/active_storage/sfx/786/786-preview.mp3",
+      "duration_s": null,
+      "tags": [],
+      "license": "mixkit-free"
+    },
+    {
+      "id": "cinematic_heartbeat_transition",
+      "category": "heartbeat",
+      "file": "sfx/heartbeat/cinematic_heartbeat_transition.mp3",
+      "description": "Transitions during panic, fear, or trauma.",
+      "source_url": "https://assets.mixkit.co/active_storage/sfx/490/490-preview.mp3",
+      "duration_s": null,
+      "tags": [],
+      "license": "mixkit-free"
+    },
+    {
+      "id": "human_heartbeat",
+      "category": "heartbeat",
+      "file": "sfx/heartbeat/human_heartbeat.mp3",
+      "description": "Claustrophobic or tense waiting scenes.",
+      "source_url": "https://assets.mixkit.co/active_storage/sfx/492/492-preview.mp3",
+      "duration_s": null,
+      "tags": [],
+      "license": "mixkit-free"
+    },
+    {
+      "id": "mystery_heartbeat",
+      "category": "heartbeat",
+      "file": "sfx/heartbeat/mystery_heartbeat.mp3",
+      "description": "Psychological mystery and heavy discoveries.",
+      "source_url": "https://assets.mixkit.co/active_storage/sfx/565/565-preview.mp3",
+      "duration_s": null,
+      "tags": [],
+      "license": "mixkit-free"
+    },
+    {
+      "id": "strong_punch",
+      "category": "punch",
+      "file": "sfx/punch/strong_punch.mp3",
+      "description": "Heavy punches and physical strikes.",
+      "source_url": "https://assets.mixkit.co/active_storage/sfx/2047/2047-preview.mp3",
+      "duration_s": null,
+      "tags": [],
+      "license": "mixkit-free"
+    },
+    {
+      "id": "fast_punch",
+      "category": "punch",
+      "file": "sfx/punch/fast_punch.mp3",
+      "description": "Quick strike synced with camera shake.",
+      "source_url": "https://assets.mixkit.co/active_storage/sfx/2155/2155-preview.mp3",
+      "duration_s": null,
+      "tags": [],
+      "license": "mixkit-free"
+    },
+    {
+      "id": "punch_impact",
+      "category": "punch",
+      "file": "sfx/punch/punch_impact.mp3",
+      "description": "Final combat impact.",
+      "source_url": "https://assets.mixkit.co/active_storage/sfx/2151/2151-preview.mp3",
+      "duration_s": null,
+      "tags": [],
+      "license": "mixkit-free"
+    },
+    {
+      "id": "electric_glitch",
+      "category": "glitch",
+      "file": "sfx/glitch/electric_glitch.mp3",
+      "description": "Glitch cuts, hallucinations, and electric powers.",
+      "source_url": "https://assets.mixkit.co/active_storage/sfx/1457/1457-preview.mp3",
+      "duration_s": null,
+      "tags": [],
+      "license": "mixkit-free"
+    },
+    {
+      "id": "glitch_static",
+      "category": "glitch",
+      "file": "sfx/glitch/glitch_static.mp3",
+      "description": "Time jumps or reality distortion.",
+      "source_url": "https://assets.mixkit.co/active_storage/sfx/2566/2566-preview.mp3",
+      "duration_s": null,
+      "tags": [],
+      "license": "mixkit-free"
+    },
+    {
+      "id": "hard_pop_click",
+      "category": "pop",
+      "file": "sfx/pop/hard_pop_click.mp3",
+      "description": "Panel pop-in, cover entrances, and Like button click pulse.",
+      "source_url": "https://assets.mixkit.co/active_storage/sfx/3005/3005-preview.mp3",
+      "duration_s": null,
+      "tags": [],
+      "license": "mixkit-free"
+    },
+    {
+      "id": "long_pop",
+      "category": "pop",
+      "file": "sfx/pop/long_pop.mp3",
+      "description": "Fun detail reveals or comedic beats.",
+      "source_url": "https://assets.mixkit.co/active_storage/sfx/2354/2354-preview.mp3",
+      "duration_s": null,
+      "tags": [],
+      "license": "mixkit-free"
+    },
+    {
+      "id": "page_turn",
+      "category": "paper",
+      "file": "sfx/paper/page_turn.mp3",
+      "description": "Comic page turn, flashback, or diary/album reveal.",
+      "source_url": "https://assets.mixkit.co/active_storage/sfx/2380/2380-preview.mp3",
+      "duration_s": null,
+      "tags": [],
+      "license": "mixkit-free"
+    },
+    {
+      "id": "paper_slide",
+      "category": "paper",
+      "file": "sfx/paper/paper_slide.mp3",
+      "description": "Quick slide of a cover or newspaper clipping.",
+      "source_url": "https://assets.mixkit.co/active_storage/sfx/1104/1104-preview.mp3",
+      "duration_s": null,
+      "tags": [],
+      "license": "mixkit-free"
+    },
+    {
+      "id": "rain_thunder",
+      "category": "atmosphere",
+      "file": "sfx/atmosphere/rain_thunder.mp3",
+      "description": "Storms, graveyard scenes, or ambushes in the rain.",
+      "source_url": "https://assets.mixkit.co/active_storage/sfx/2415/2415-preview.mp3",
+      "duration_s": null,
+      "tags": [],
+      "license": "mixkit-free"
+    },
+    {
+      "id": "light_rain",
+      "category": "atmosphere",
+      "file": "sfx/atmosphere/light_rain.mp3",
+      "description": "Subtle melancholic rain ambience.",
+      "source_url": "https://assets.mixkit.co/active_storage/sfx/2390/2390-preview.mp3",
+      "duration_s": null,
+      "tags": [],
+      "license": "mixkit-free"
+    },
+    {
+      "id": "camera_shutter",
+      "category": "atmosphere",
+      "file": "sfx/atmosphere/camera_shutter.mp3",
+      "description": "Freeze-frames or photo moments.",
+      "source_url": "https://assets.mixkit.co/active_storage/sfx/1430/1430-preview.mp3",
+      "duration_s": null,
+      "tags": [],
+      "license": "mixkit-free"
+    },
+    {
+      "id": "glass_break",
+      "category": "atmosphere",
+      "file": "sfx/atmosphere/glass_break.mp3",
+      "description": "Shattering glass, break-ins, or collapse moments.",
+      "source_url": "https://assets.mixkit.co/active_storage/sfx/1317/1317-preview.mp3",
+      "duration_s": null,
+      "tags": [],
+      "license": "mixkit-free"
+    }
+  ]
+}

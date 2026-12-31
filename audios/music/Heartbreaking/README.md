@@ -1,0 +1,3 @@
+- Use for sad, melancholic, painful, reflective, or heavy-ending comic stories.
+- Mood: `melancholic` | Start offset (`start_s`): `0.0s`
+- License: CC-BY-4.0 (Kevin MacLeod, incompetech.com).

@@ -1,0 +1,1 @@
+- Use as a neutral fallback when no specific mood dominates the story.

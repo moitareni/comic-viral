@@ -1,0 +1,3 @@
+- Use for intense action, high-stakes tension, and breath-taking chase sequences.
+- Mood: `tension` | Start offset (`start_s`): `0.0s`
+- License: CC-BY-4.0 (Kevin MacLeod, incompetech.com).

@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "comic-search"
+version = "2.0.0"
+description = "Async comic search and download engine for Internet Archive with HTTP/2, SQLite caching, and hexagonal architecture."
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = [
+    "httpx[http2]>=0.27",
+    "tenacity>=8.2",
+]
+
+[project.optional-dependencies]
+pdf = [
+    "img2pdf>=0.5",
+    "Pillow>=10.0",
+]
+dev = [
+    "pytest>=8.0",
+    "pytest-asyncio>=0.23",
+    "respx>=0.21",
+]
+
+[project.scripts]
+comic-search = "comic_search.interfaces.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["comic_search*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" role="img" aria-label="FFmpeg perceptual audio normalization chain">
+  <defs>
+    <linearGradient id="abg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <marker id="aarr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#fbbf24"/>
+    </marker>
+    <marker id="aarr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34d399"/>
+    </marker>
+    <style>
+      text { font-family: "Inter", "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .h { fill: #f8fafc; font-size: 19px; font-weight: 700; }
+      .sub { fill: #94a3b8; font-size: 12.5px; }
+      .tag { fill: #fde68a; font-size: 10px; font-weight: 700; letter-spacing: 0.06em; }
+      .t { fill: #f8fafc; font-size: 12.5px; font-weight: 700; }
+      .d { fill: #cbd5e1; font-size: 11px; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="240" rx="20" fill="url(#abg)" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="32" y="40" class="h">Automatic Perceptual Audio Normalization (FFmpeg, Local)</text>
+  <text x="32" y="61" class="sub">Balances soft, bass-heavy tracks against bright, loud tracks so every music bed sits evenly behind the narration</text>
+
+  <!-- 8 stages: width 122, gap 22, left margin 32 -> ends at 32 + 8*122 + 7*22 = 1162 -->
+  <rect x="32" y="88" width="122" height="92" rx="12" fill="#131e30" stroke="#64748b" stroke-width="1.3"/>
+  <text x="93" y="112" text-anchor="middle" class="tag">01 INPUT</text>
+  <text x="93" y="138" text-anchor="middle" class="t">Raw Track</text>
+  <text x="93" y="158" text-anchor="middle" class="d">-ss start_s</text>
+
+  <rect x="176" y="88" width="122" height="92" rx="12" fill="#131e30" stroke="#38bdf8" stroke-width="1.3"/>
+  <text x="237" y="112" text-anchor="middle" class="tag">02 CLEAN</text>
+  <text x="237" y="138" text-anchor="middle" class="t">HPF 120 Hz</text>
+  <text x="237" y="158" text-anchor="middle" class="d">Trim sub-bass</text>
+
+  <rect x="320" y="88" width="122" height="92" rx="12" fill="#131e30" stroke="#818cf8" stroke-width="1.3"/>
+  <text x="381" y="112" text-anchor="middle" class="tag">03 TILT</text>
+  <text x="381" y="138" text-anchor="middle" class="t">Low-Shelf</text>
+  <text x="381" y="158" text-anchor="middle" class="d">180 Hz (dark)</text>
+
+  <rect x="464" y="88" width="122" height="92" rx="12" fill="#231d12" stroke="#fbbf24" stroke-width="1.5"/>
+  <text x="525" y="112" text-anchor="middle" class="tag">04 CACHE</text>
+  <text x="525" y="138" text-anchor="middle" class="t">Mid Gain</text>
+  <text x="525" y="158" text-anchor="middle" class="d">300-2500 Hz</text>
+
+  <rect x="608" y="88" width="122" height="92" rx="12" fill="#1c1830" stroke="#a78bfa" stroke-width="1.3"/>
+  <text x="669" y="112" text-anchor="middle" class="tag">05 LEVEL</text>
+  <text x="669" y="138" text-anchor="middle" class="t">Compressor</text>
+  <text x="669" y="158" text-anchor="middle" class="d">If LRA &gt; 4.2</text>
+
+  <rect x="752" y="88" width="122" height="92" rx="12" fill="#201830" stroke="#c084fc" stroke-width="1.3"/>
+  <text x="813" y="112" text-anchor="middle" class="tag">06 POCKET</text>
+  <text x="813" y="138" text-anchor="middle" class="t">Voice EQ</text>
+  <text x="813" y="158" text-anchor="middle" class="d">-2.5 dB @ 2.8k</text>
+
+  <rect x="896" y="88" width="122" height="92" rx="12" fill="#231926" stroke="#fb7185" stroke-width="1.3"/>
+  <text x="957" y="112" text-anchor="middle" class="tag">07 DUCK</text>
+  <text x="957" y="138" text-anchor="middle" class="t">Limiter + Duck</text>
+  <text x="957" y="158" text-anchor="middle" class="d">Sidechain voice</text>
+
+  <rect x="1040" y="88" width="128" height="92" rx="12" fill="#0f2522" stroke="#34d399" stroke-width="1.6"/>
+  <text x="1104" y="112" text-anchor="middle" class="tag" fill="#6ee7b7">08 MASTER</text>
+  <text x="1104" y="138" text-anchor="middle" class="t">Loudnorm 2-pass</text>
+  <text x="1104" y="158" text-anchor="middle" class="d">-14 LUFS / -1 dBTP</text>
+
+  <path d="M 154 134 L 172 134" fill="none" stroke="#fbbf24" stroke-width="2" marker-end="url(#aarr)"/>
+  <path d="M 298 134 L 316 134" fill="none" stroke="#fbbf24" stroke-width="2" marker-end="url(#aarr)"/>
+  <path d="M 442 134 L 460 134" fill="none" stroke="#fbbf24" stroke-width="2" marker-end="url(#aarr)"/>
+  <path d="M 586 134 L 604 134" fill="none" stroke="#fbbf24" stroke-width="2" marker-end="url(#aarr)"/>
+  <path d="M 730 134 L 748 134" fill="none" stroke="#fbbf24" stroke-width="2" marker-end="url(#aarr)"/>
+  <path d="M 874 134 L 892 134" fill="none" stroke="#fbbf24" stroke-width="2" marker-end="url(#aarr)"/>
+  <path d="M 1018 134 L 1036 134" fill="none" stroke="#34d399" stroke-width="2.2" marker-end="url(#aarr-g)"/>
+
+  <text x="600" y="212" text-anchor="middle" class="sub">Measured once and cached in audios/manifest.json  •  Recalibrate after adding music: audio_mixer.py --calibrate-library</text>
+</svg>
